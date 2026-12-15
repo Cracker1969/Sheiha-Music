@@ -58,6 +58,7 @@ h2 span{color:var(--gold2)}
 .track .play:hover{background:var(--gold);color:#141005}
 .track .name{flex:1;min-width:0;font-size:18px;overflow-wrap:break-word}
 .track .time{color:var(--muted);font-size:15px}
+.song{margin-bottom:18px}.song .name{font-size:18px;margin-bottom:8px}.song iframe{width:100%;height:150px;border:1px solid rgba(212,175,55,.35);border-radius:14px;background:#111}
 .soon{font-size:12px;color:var(--gold2);border:1px solid rgba(212,175,55,.5);padding:2px 9px;border-radius:20px;letter-spacing:.5px}
 .order{background:linear-gradient(rgba(8,10,8,.82),rgba(8,10,8,.9)),none center/cover;border-top:1px solid rgba(212,175,55,.35);border-bottom:1px solid rgba(212,175,55,.35);max-width:none;text-align:center}
 .order p{max-width:640px;margin:14px auto 30px;font-size:18px;line-height:1.7;color:var(--cream)}
@@ -126,59 +127,64 @@ footer .logo{margin-bottom:10px}
 
 <section id="songs">
   <h2>Песни</h2>
-  <p class="sub">Новите песни се качват тук една по една — скоро ще свирят направо от сайта.</p>
+  <p class="sub">Всички песни от Suno, сортирани по стил — натисни и слушай направо от сайта.</p>
+
 
   <div class="album" id="baladi">
     <img class="cover" data-img="cover-baladi-new" alt="Балади обложка">
     <div>
-      <h3>Балади</h3><div class="artist">Sheih Music</div>
-      <div class="track"><span class="num">1</span><button class="play">▶</button><span class="name">Спомен в мен</span><span class="soon">скоро</span><span class="time">3:01</span></div>
-      <div class="track"><span class="num">2</span><button class="play">▶</button><span class="name">Твоят свят в мен</span><span class="soon">скоро</span><span class="time">3:35</span></div>
-      <div class="track"><span class="num">3</span><button class="play">▶</button><span class="name">В очите ти намерих дом</span><span class="soon">скоро</span><span class="time">2:35</span></div>
-      <div class="track"><span class="num">4</span><button class="play">▶</button><span class="name">Виждам те в съня си, дишам твоя дъх</span><span class="soon">скоро</span><span class="time">3:55</span></div>
-      <div class="track"><span class="num">5</span><button class="play">▶</button><span class="name">За теб</span><span class="soon">скоро</span><span class="time">2:27</span></div>
+      <h3>Балади</h3><div class="artist">Sheih Music · 7 песни</div>
+      <div class="song"><div class="name">Без заглавие</div><iframe loading="lazy" src="https://suno.com/embed/d07d1818-c605-445c-998d-51e1d4994dc2" title="Без заглавие"></iframe></div>
+      <div class="song"><div class="name">Моят Рай</div><iframe loading="lazy" src="https://suno.com/embed/b0234f6f-55af-42a1-ab71-0165961d656f" title="Моят Рай"></iframe></div>
+      <div class="song"><div class="name">Твоят свят в мен</div><iframe loading="lazy" src="https://suno.com/embed/7af78858-6e49-4498-9603-569554469a4d" title="Твоят свят в мен"></iframe></div>
+      <div class="song"><div class="name">Твоят спомен в мен</div><iframe loading="lazy" src="https://suno.com/embed/dee82bd3-6620-4cb2-a59b-a669b0eee311" title="Твоят спомен в мен"></iframe></div>
+      <div class="song"><div class="name">Твоят спомен в мен</div><iframe loading="lazy" src="https://suno.com/embed/bbe78a7d-13f7-4537-9cbd-2807d24c67a1" title="Твоят спомен в мен"></iframe></div>
+      <div class="song"><div class="name">Виждам те в съня си, дишам твоя дъх</div><iframe loading="lazy" src="https://suno.com/embed/c85ab7e8-1dc0-42db-a592-26cb38f1eeac" title="Виждам те в съня си, дишам твоя дъх"></iframe></div>
+      <div class="song"><div class="name">Къде си ти, ива, любов голяма</div><iframe loading="lazy" src="https://suno.com/embed/1b3d2e52-8e3d-448b-9165-628a510b84ee" title="Къде си ти, ива, любов голяма"></iframe></div>
     </div>
   </div>
 
   <div class="album" id="rock">
     <img class="cover" data-img="cover-rock" alt="Рок балади обложка">
     <div>
-      <h3>Рок балади</h3><div class="artist">Sheih Music</div>
-      <div class="track"><span class="num">1</span><button class="play">▶</button><span class="name">Родих се с буря в гърдите</span><span class="soon">скоро</span><span class="time">3:05</span></div>
-      <div class="track"><span class="num">2</span><button class="play">▶</button><span class="name">Без дъх от теб</span><span class="soon">скоро</span><span class="time">3:10</span></div>
-      <div class="track"><span class="num">3</span><button class="play">▶</button><span class="name">Вятър от сълзи</span><span class="soon">скоро</span><span class="time">2:58</span></div>
+      <h3>Рок балади</h3><div class="artist">Sheih Music · 2 песни</div>
+      <div class="song"><div class="name">Родих се с буря в гърдите, с пламък в оч</div><iframe loading="lazy" src="https://suno.com/embed/e5f9e726-cfc5-43f8-adf9-6abd5fb045f0" title="Родих се с буря в гърдите, с пламък в оч"></iframe></div>
+      <div class="song"><div class="name">Всяка нощ, щом затворя очи</div><iframe loading="lazy" src="https://suno.com/embed/df3dd5b4-c1f8-4df5-a5f0-0bf46822b8df" title="Всяка нощ, щом затворя очи"></iframe></div>
     </div>
   </div>
 
   <div class="album" id="popfolk">
     <img class="cover" data-img="cover-popfolk-new" alt="Поп фолк обложка">
     <div>
-      <h3>Поп фолк</h3><div class="artist">Sheih Music</div>
-      <div class="track"><span class="num">1</span><button class="play">▶</button><span class="name">До зори</span><span class="soon">скоро</span><span class="time">2:45</span></div>
-      <div class="track"><span class="num">2</span><button class="play">▶</button><span class="name">Любо краля</span><span class="soon">скоро</span><span class="time">2:08</span></div>
-      <div class="track"><span class="num">3</span><button class="play">▶</button><span class="name">Последната нощ</span><span class="soon">скоро</span><span class="time">2:30</span></div>
-      <div class="track"><span class="num">4</span><button class="play">▶</button><span class="name">Тялото гори</span><span class="soon">скоро</span><span class="time">2:17</span></div>
-      <div class="track"><span class="num">5</span><button class="play">▶</button><span class="name">Без теб не дишам</span><span class="soon">скоро</span><span class="time">2:23</span></div>
+      <h3>Поп фолк</h3><div class="artist">Sheih Music · 7 песни</div>
+      <div class="song"><div class="name">Lyrics (Bulgarian):</div><iframe loading="lazy" src="https://suno.com/embed/2be6acc6-fcda-4e9b-bf99-e10f5c5a5516" title="Lyrics (Bulgarian):"></iframe></div>
+      <div class="song"><div class="name">Последната ми слабост</div><iframe loading="lazy" src="https://suno.com/embed/684c8b9d-7ff4-4cdd-b78f-9007af470cc1" title="Последната ми слабост"></iframe></div>
+      <div class="song"><div class="name">Без тебе не мога”</div><iframe loading="lazy" src="https://suno.com/embed/7bb8487b-52a2-4976-9307-ac5a7248a146" title="Без тебе не мога”"></iframe></div>
+      <div class="song"><div class="name">Без тебе не мога”</div><iframe loading="lazy" src="https://suno.com/embed/f8ab3391-50b3-4b14-bf58-94f5f70b950c" title="Без тебе не мога”"></iframe></div>
+      <div class="song"><div class="name">Нощта гори</div><iframe loading="lazy" src="https://suno.com/embed/532725f1-42c8-49fd-a3f9-0318af12f9bc" title="Нощта гори"></iframe></div>
+      <div class="song"><div class="name">Влизаш в клуба, светлините горят</div><iframe loading="lazy" src="https://suno.com/embed/49b0909e-776e-41dd-ab20-e3396cd84965" title="Влизаш в клуба, светлините горят"></iframe></div>
+      <div class="song"><div class="name">Без теб не дишам</div><iframe loading="lazy" src="https://suno.com/embed/e7bc1c3a-8b9c-4ac7-a118-84ee476d5c1c" title="Без теб не дишам"></iframe></div>
     </div>
   </div>
 
   <div class="album" id="soul">
     <img class="cover" data-img="cover-soul-new" alt="Музика за душата обложка">
     <div>
-      <h3>Музика за душата</h3><div class="artist">Sheih Music</div>
-      <div class="track"><span class="num">1</span><button class="play">▶</button><span class="name">Айде наздраве, бейби!</span><span class="soon">скоро</span><span class="time">2:21</span></div>
-      <div class="track"><span class="num">2</span><button class="play">▶</button><span class="name">Всички луди тази нощ</span><span class="soon">скоро</span><span class="time">2:21</span></div>
-      <div class="track"><span class="num">3</span><button class="play">▶</button><span class="name">Купон без край</span><span class="soon">скоро</span><span class="time">2:21</span></div>
-      <div class="track"><span class="num">4</span><button class="play">▶</button><span class="name">Наздраве, живот!</span><span class="soon">скоро</span><span class="time">2:33</span></div>
+      <h3>Музика за душата</h3><div class="artist">Sheih Music · 3 песни</div>
+      <div class="song"><div class="name">Elektric</div><iframe loading="lazy" src="https://suno.com/embed/4753178e-f53c-46ae-bad0-f7a5015baf19" title="Elektric"></iframe></div>
+      <div class="song"><div class="name">The Sound of Silence – Rising to the Night 2k26 Remix Cover ( DJ Monster Edit )(mp3j.cc).mp3 (Remix)</div><iframe loading="lazy" src="https://suno.com/embed/5a44a4a2-178f-4a60-8369-50c74d4fba10" title="The Sound of Silence – Rising to the Night 2k26 Remix Cover ( DJ Monster Edit )(mp3j.cc).mp3 (Remix)"></iframe></div>
+      <div class="song"><div class="name">Lyrics:</div><iframe loading="lazy" src="https://suno.com/embed/61ae50fd-d19e-4c86-a8c3-b85a0ce2f4ba" title="Lyrics:"></iframe></div>
     </div>
   </div>
 
   <div class="album" id="serbian">
     <img class="cover" data-img="cover-serbian-new" alt="Сръбска музика обложка">
     <div>
-      <h3>Сръбска музика</h3><div class="artist">Sheih Music</div>
-      <div class="track"><span class="num">1</span><button class="play">▶</button><span class="name">Daj svoje srce, daj svoju dušu</span><span class="soon">скоро</span><span class="time">2:52</span></div>
-      <div class="track"><span class="num">2</span><button class="play">▶</button><span class="name">Tebi dajem sve</span><span class="soon">скоро</span><span class="time">3:14</span></div>
+      <h3>Сръбска музика</h3><div class="artist">Sheih Music · 4 песни</div>
+      <div class="song"><div class="name">Селанка на слънце</div><iframe loading="lazy" src="https://suno.com/embed/ab8faff0-6987-407e-b408-f1838347db6f" title="Селанка на слънце"></iframe></div>
+      <div class="song"><div class="name">Селанка и Градјанка</div><iframe loading="lazy" src="https://suno.com/embed/03cee99b-f0ee-47c3-806f-efb1a4f8e4ee" title="Селанка и Градјанка"></iframe></div>
+      <div class="song"><div class="name">Селанка и Градјанка</div><iframe loading="lazy" src="https://suno.com/embed/4a31351a-e965-465e-b291-722901291fab" title="Селанка и Градјанка"></iframe></div>
+      <div class="song"><div class="name">Ljubav bez tebe” (Любов без теб</div><iframe loading="lazy" src="https://suno.com/embed/635a675f-d1c1-4633-ba50-de230a5d0f33" title="Ljubav bez tebe” (Любов без теб"></iframe></div>
     </div>
   </div>
 </section>
