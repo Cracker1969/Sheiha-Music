@@ -211,11 +211,12 @@ footer .logo{margin-bottom:10px}
     <label>Твоят текст или историята ти</label>
     <textarea id="fText" placeholder="Напиши текста си, или разкажи историята — ние ще я превърнем в песен..."></textarea>
     <div class="sendrow">
+      <button class="sendbtn" onclick="sendOrder('email')">Изпрати по имейл</button>
+      <button class="sendbtn" onclick="sendOrder('messenger')">Изпрати в Messenger</button>
       <button class="sendbtn" onclick="sendOrder('viber')">Изпрати във Viber</button>
       <button class="sendbtn" onclick="sendOrder('whatsapp')">Изпрати в WhatsApp</button>
-      <button class="sendbtn" onclick="sendOrder('messenger')">Изпрати в Messenger</button>
-      <button class="sendbtn" onclick="sendOrder('tiktok')">Копирай за TikTok</button>
     </div>
+    <p style="margin-top:16px;color:var(--muted);font-size:14px;text-align:center">Поръчки и на имейл: Mi1969sho@outlook.com</p>
   </form>
 </section>
 
@@ -276,7 +277,8 @@ function orderText(){
 function sendOrder(where){
   const t=orderText(), e=encodeURIComponent(t);
   if(navigator.clipboard) navigator.clipboard.writeText(t);
-  if(where==='viber') location.href='viber://forward?text='+e;
+  if(where==='email') location.href='mailto:Mi1969sho@outlook.com?subject='+encodeURIComponent('Поръчка за песен — Sheih Harmony Music')+'&body='+e;
+  else if(where==='viber') location.href='viber://forward?text='+e;
   else if(where==='whatsapp') window.open('https://wa.me/?text='+e,'_blank');
   else if(where==='messenger') window.open('https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fcracker1969.github.io%2FSheih-Harmony-Music%2F&quote='+e,'_blank');
   else alert('Поръчката е копирана! Постави я в съобщение в TikTok до Sheih Harmony Music.');
